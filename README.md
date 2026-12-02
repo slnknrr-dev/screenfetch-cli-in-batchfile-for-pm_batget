@@ -11,6 +11,8 @@ screenfetch for Windows: a system summary beside a logo.
 | depends | [argp][] [cim][] [dt][] |
 | license | MIT |
 
+`screenfetch` prints the system beside a Windows logo: OS, kernel, uptime, shell, resolution, CPU, GPU, RAM, disk. `-n` leaves the logo out, `-N` the colors, `-L` prints only the logo.
+
 A package of [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin), a Unix-like userland for Windows written in batch.
 
 ## Install
@@ -21,7 +23,7 @@ batget install screenfetch
 
 ## Status
 
-The code is being moved here from banix. No release yet.
+Works. The code follows the second banix calling convention; output and exit codes match the first version. Every command also comes as one `.bat` file in the release.
 
 ## License
 
