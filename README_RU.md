@@ -5,7 +5,7 @@ screenfetch для Windows: сводка о системе рядом с лог�
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.1.1 |
 | category | system |
 | bin | `screenfetch` |
 | depends | [argp][] [cim][] [dt][] |
